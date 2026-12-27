@@ -12,3 +12,7 @@ authors:
     given-names: "Cesar Hernando"
     affiliation: "Institución Universitaria Tecnológica de Santander"
     orcid: "https://orcid.org/0000-0001-6077-6458"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25698553"
+    description: "Data on Zenodo"
