@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+# Only for circuits, the noise model and the IBM processor
+qiskit==2.5.0
+qiskit-aer==0.18.4
+qiskit-ibm-runtime==0.47.0

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "QuantumDiscovery: Noise-Aware Evolutionary Search of Quantum Circuits with Attribution of Large Language Model Contributions"
+type: software
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/chvn00/QuantumDiscovery"
+keywords: ["quantum circuit search", "evolutionary algorithms", "large language models", "variational quantum algorithms", "IBM Quantum", "explainable AI"]
+authors:
+  - family-names: "Valencia Niño"
+    given-names: "Cesar Hernando"
+    affiliation: "Institución Universitaria Tecnológica de Santander"
+    orcid: "https://orcid.org/0000-0001-6077-6458"
